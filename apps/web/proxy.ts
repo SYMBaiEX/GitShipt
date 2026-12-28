@@ -38,7 +38,6 @@ const connectSrc = [
   "https://*.supabase.co",
   "https://*.neon.tech",
   "https://*.vercel.app",
-  "https://vitals.vercel-insights.com",
   "https://va.vercel-scripts.com",
   "wss:",
 ].join(" ");
@@ -69,7 +68,6 @@ function buildContentSecurityPolicy({ isEmbed }: { isEmbed: boolean }) {
     "'self'",
     "'unsafe-inline'",
     "https://va.vercel-scripts.com",
-    "https://vitals.vercel-insights.com",
     "https://vercel.live",
     ...(isDev ? ["'unsafe-eval'"] : []),
   ].join(" ");
